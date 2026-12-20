@@ -8,7 +8,7 @@
 
 Replication materials for the paper:
 
-> Z. Çukur and T. Döner, **"Known Exploited Vulnerabilities and Disclosed Data Breaches: A Case- and Sector-Level Analysis of the U.S. Health Sector,"** MIS 513 term paper, M.A. in Management Information Systems, Boğaziçi University, 2026.
+> Z. Çukur and T. Döner, **"Known Exploited Vulnerabilities and Disclosed Data Breaches: A Case- and Sector-Level Analysis of the U.S. Health Sector,"**.
 
 Organizations are told to patch what is known to be exploited. But did that warning arrive *before* real breaches? KEVlar answers the question at two levels:
 
