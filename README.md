@@ -6,7 +6,7 @@
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![Python 3](https://img.shields.io/badge/python-3-3776AB.svg)](requirements.txt)
 
-Replication materials for the paper:
+Replication materials for the paper — case sources, coding sheet and analysis code:
 
 > Z. Çukur and T. Döner, **"Known Exploited Vulnerabilities and Disclosed Data Breaches: A Case- and Sector-Level Analysis of the U.S. Health Sector,"**.
 
@@ -59,12 +59,14 @@ One run reproduces every number, table and figure in the paper. Outputs go to `r
 | `rq1/kevfirst_build.py` | Clocks and delays for the KEV-first cases |
 | `rq1/table3_clocks.py` | Three clocks for every case with a known intrusion date (Table III) |
 | `rq1/fig_clocks.py` | `figures/fig_clocks.png` (Fig. 2) |
+| `rq1/case_sources.py` | `CASE_SOURCES.md`, the per-case source list |
 | `rq2/build_series.py` | Monthly series, January 2022 – September 2026 |
 | `rq2/rq2_analysis.py` | Cross-correlation, regression, Granger tests (Section IV.B), `figures/fig_ccf.png` (Fig. 3) |
 
 ## Repository layout
 
 ```
+CASE_SOURCES.md                 sources for every case (the paper's source appendix)
 data/
   raw/                          public source data, unchanged
     hhs_ocr_breaches_2026-11-24.csv     HHS OCR breach portal export, 24 Nov 2026
@@ -80,7 +82,7 @@ rq2/                            sector-level scripts
 figures/                        figures produced by the scripts
 ```
 
-Every case row lists the official sources used (state attorney general filings, SEC filings, court and settlement documents, the entities' own notices). These links take the place of a per-case source appendix in the paper.
+**[CASE_SOURCES.md](CASE_SOURCES.md)** lists the sources for every case, with the evidence level and CVE: official sources first (state attorney general filings, SEC filings, court and settlement documents, the entities' own notices), then news reports that were used only as leads. It serves as the per-case source appendix of the paper and is generated from the coding sheet by `rq1/case_sources.py`.
 
 ## Method in brief
 
