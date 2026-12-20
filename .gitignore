@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+rq1/out/
+rq2/out/

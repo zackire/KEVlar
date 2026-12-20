@@ -1,0 +1,21 @@
+"Selection rule (draft, fix before searching): CVE in KEV v2026.11.25, dateAdded 2022-01 to 2026-09, knownRansomwareCampaignUse = Known, internet-facing product, and at least one health-sector victim whose official notice (state AG letter, HHS entry, SEC filing, AG settlement) names the product or CVE. Max 5 victims per CVE. Include both zero-day campaigns and n-day cases.",,,,,,,,
+,,,,,,,,
+Table 1. Candidate CVEs,,,,,,,,
+CVE,Product,KEV dateAdded,KEV ransomware,Exploitation pattern,Health victims found so far,Evidence quality,Recommendation,Notes
+CVE-2023-0669,Fortra GoAnywhere MFT,2023-02-10,Known,"Zero-day mass campaign (Cl0p), Jan-Feb 2023","CHSPSC (Community Health Systems), Brightline, NationsBenefits, Intellihartx (all in HHS file)",Strong: Maine and Idaho AG letters from CHSPSC name GoAnywhere,Pick,"Clocks will likely be negative (zero-day), same as MOVEit"
+CVE-2024-50623 / CVE-2024-55956,Cleo VLTrader / Harmony / LexiCom,2024-12-13 / 2024-12-17,Known,"Zero-day mass campaign (Cl0p), Dec 2024","Cierant Corp (HHS 232,506); Ascension Health (HHS 437,329, link to Cleo only reported by media)",Strong for Cierant (Montana DOJ letter names Cleo VLTrader); Ascension is D,Pick,"Two CVEs, one campaign: treat as one candidate"
+CVE-2023-3519,Citrix NetScaler ADC / Gateway,2023-07-19,Known,Patch 2023-07-18; HealthAlliance exploited Sep-Oct 2023 (n-day),"HealthAlliance Hospital (HHS 264,197)",Strong: NY AG settlement names the CVE,Pick,Only candidate so far with a likely positive clock (n-day)
+CVE-2023-4966,Citrix NetScaler (Citrix Bleed),2023-10-18,Known,Zero-day from Aug 2023; patch 2023-10-10; mass n-day exploitation after,None confirmed yet (HC3 and AHA alerts only),Weak so far,Maybe,Search for notices naming Citrix Bleed; useful for n-day clocks
+CVE-2023-34362,Progress MOVEit Transfer,2023-06-02,Known,"Zero-day mass campaign (Cl0p), May-Jun 2023","Already 3 pilot cases (Welltok, Maximus, Delta Dental)",Strong,Optional,Adds more zero-day cases; overlaps with pilot
+CVE-2025-61882,Oracle E-Business Suite,2025-10-06,Known,"Zero-day mass campaign (Cl0p), 2025",None found yet (AHA and Health-ISAC alerts only),Weak so far,Maybe,Recent; notices may still be coming
+CVE-2023-43208,NextGen Healthcare Mirth Connect,2024-05-20,Known,"Patch Oct 2023 (v4.4.1), KEV May 2024 (n-day)",None found yet,Weak so far,Maybe,Health-specific product; low yield expected
+,,,,,,,,
+"Table 2. Matched HHS reports (from hhs.csv, Hacking/IT Incident)",,,,,,,,
+Entity (HHS),CVE / campaign,HHS submitted,Individuals (HHS),Business associate,Official source naming product,Evidence level (to code),Coded by,
+"Community Health Systems Professional Services Corporations (CHSPSC), LLC",GoAnywhere CVE-2023-0669,2023-03-16,1173555,Yes,Maine AG + Idaho AG letters,,,
+"NationsBenefits Holdings, LLC",GoAnywhere CVE-2023-0669,2023-04-13,3099502,Yes,to find,,,
+"Intellihartx, LLC",GoAnywhere CVE-2023-0669,2023-06-08,489830,Yes,to find,,,
+"Brightline, Inc. (largest of several entries)",GoAnywhere CVE-2023-0669,2023-04-07,473467,Yes,to find,,,Brightline filed 10+ separate HHS entries
+Cierant Corporation,Cleo CVE-2024-50623 / -55956,2025-07-03,232506,Yes,Montana DOJ notice letter,,,
+Ascension Health,Cleo (media link only),2025-04-28,437329,No,Notice does not name Cleo,,,Likely D
+Health Alliance Hospital Mary's Avenue Campus,Citrix CVE-2023-3519,2023-12-11,264197,No,NY AG settlement,,,

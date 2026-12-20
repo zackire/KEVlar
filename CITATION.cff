@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "KEVlar: Replication materials for 'Known Exploited Vulnerabilities and Disclosed Data Breaches'"
+authors:
+  - family-names: "Çukur"
+    given-names: "Zakire"
+    affiliation: "Boğaziçi University"
+  - family-names: "Döner"
+    given-names: "Tuğba"
+    affiliation: "Boğaziçi University"
+date-released: 2026-12-20
+version: "1.0"
+repository-code: "https://github.com/<user>/KEVlar"
+license: MIT
+abstract: "Case sources, coding sheet and analysis code for a case- and sector-level analysis of whether CISA KEV listing preceded HHS OCR breach reports in the U.S. health sector, 2022-2026."
+keywords:
+  - breach disclosure
+  - cyber threat intelligence
+  - exposure window
+  - healthcare data breaches
+  - HHS OCR
+  - known exploited vulnerabilities
+preferred-citation:
+  type: report
+  title: "Known Exploited Vulnerabilities and Disclosed Data Breaches: A Case- and Sector-Level Analysis of the U.S. Health Sector"
+  authors:
+    - family-names: "Çukur"
+      given-names: "Zakire"
+    - family-names: "Döner"
+      given-names: "Tuğba"
+  institution:
+    name: "Boğaziçi University"
+  year: 2026

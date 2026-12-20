@@ -1,0 +1,14 @@
+Item,"Rule (draft, to agree with Tuğba)"
+Case selection,"Six largest Hacking/IT Incident reports per submission year by individuals affected (HHS OCR export, 24 Nov 2026). 2026 runs to 16 Oct."
+Evidence level A,"An official source (the entity's own notice, SEC filing, state AG filing, CISA advisory, court filing) names the CVE, or names the product and the vendor advisory so that only one CVE fits (CVE mapped; say so in Notes)."
+Evidence level B,A credible incident-response report or major news outlet names the CVE for this entity; no official confirmation.
+Evidence level C,Only the product or campaign is named; the CVE is inferred.
+Evidence level D,"No technical entry point published, or the entry point is not a software vulnerability (e.g. stolen credentials, phishing)."
+Intrusion start,"Earliest date of unauthorized access in the official notice. If only a discovery date is published, leave blank and note it."
+Known,"Date of the first public advisory for the CVE (vendor advisory or NVD, whichever is earlier)."
+Fixable,Date the vendor released a patch.
+KEV added,dateAdded in CISA KEV catalog v2026.11.25.
+Clock columns,"Intrusion start minus each date, in days. Negative = the intrusion began before that event (e.g. a zero-day)."
+"Sources to check, in order","Entity notice and state AG filings (Maine, California, Massachusetts, Vermont, etc.); SEC 8-K; CISA/FBI advisories; court complaints; major news. Aggregator sites only as leads."
+Coding (as done),"Each author coded half of the cases; the other author checked every case against its sources and labels were harmonized (2026-12-13). Not independent double coding, so no kappa. Unit of analysis = HHS report (Concentra counted separately from PJ&A, overlap noted)."
+"Campaign-date rule (KEV-first, agreed 2026-12-11)","If a victim's own notice gives no intrusion date and the case belongs to a single vendor campaign, use the intrusion window stated in another victim's official notice for the same vendor event. Mark the row 'CAMPAIGN DATE' in Notes. Non-official sources (vendor blogs, IR firms) are not used for intrusion dates."
