@@ -10,7 +10,7 @@ authors:
     affiliation: "Boğaziçi University"
 date-released: 2026-12-20
 version: "1.0"
-repository-code: "https://github.com/<user>/KEVlar"
+repository-code: "https://github.com/zackire/KEVlar"
 license: MIT
 abstract: "Case sources, coding sheet and analysis code for a case- and sector-level analysis of whether CISA KEV listing preceded HHS OCR breach reports in the U.S. health sector, 2022-2026."
 keywords:
