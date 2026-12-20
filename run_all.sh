@@ -8,6 +8,7 @@ PY="${PYTHON:-python3}"
 "$PY" rq1/kevfirst_build.py      # KEV-first clocks and delays
 "$PY" rq1/table3_clocks.py       # Table III
 "$PY" rq1/fig_clocks.py          # Fig. 2
+"$PY" rq1/case_sources.py        # CASE_SOURCES.md (per-case sources)
 "$PY" rq2/build_series.py        # monthly series
 "$PY" rq2/rq2_analysis.py        # Section IV.B, Fig. 3
 cp rq2/out/fig2_ccf.png figures/fig_ccf.png
